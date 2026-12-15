@@ -5,5 +5,6 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "flax>=0.12.12",
     "jax>=0.12.1",
 ]
